@@ -18,7 +18,7 @@ claude mcp add --transport http --scope user tweetapi https://mcp.tweetapi.com/m
 claude mcp login tweetapi
 ```
 
-Grok Build (formerly Cursor), desktop app, in `~/.cursor/mcp.json`:
+Grok Build desktop app, in `~/.cursor/mcp.json`:
 
 ```json
 {
